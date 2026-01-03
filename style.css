@@ -1,0 +1,41 @@
+html{
+    margin: 0;
+}
+.container{
+    margin: 100px auto 100px;
+    padding: 20px;
+    text-align: center;
+}
+
+body{
+        background-color: lightblue;
+
+}
+label{
+    padding: 20px;
+}
+input{
+    background-color: rgb(246, 238, 178);
+}
+
+p{
+    padding: 20px;
+}
+#results{
+    padding: 50px;
+    margin: 50px;
+    font-size: x-large;
+    font-weight: bold;
+}
+.note{
+    color: rgb(255, 255, 255);
+}
+.calculate{
+    margin-left: 54px;
+    background-color: brown;
+    border: 0px;
+    padding: 10px;
+    border-radius: 10px;
+    color: wheat;
+    cursor: pointer;
+}
